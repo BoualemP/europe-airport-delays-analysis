@@ -2,6 +2,8 @@
 
 Where do arrival ATFM delays build up at European airports, and how do Lisbon, Porto and Faro compare? This notebook analyses 293 airports in 42 countries reported by EUROCONTROL, from January 2014 to October 2026. ATFM (air traffic flow management) delay is the delay imposed on a flight because of a capacity constraint at its destination airport; it is not total flight punctuality. "Europe" here means every airport EUROCONTROL reports, some of them outside geographic Europe. Source: EUROCONTROL Aviation Intelligence Portal. Data © EUROCONTROL. The data is not included in this repository: the notebook downloads it, keeps a local cache and shows the retrieval date.
 
+Interactive dashboard: [europe-airport-delays.onrender.com](https://europe-airport-delays.onrender.com) ([code](https://github.com/BoualemP/europe-airport-delays-dashboard)). It shows the same data by year, airport and country.
+
 ## Results
 
 | 2025 | ATFM delay min per arrival | Arrivals with ATFM delay | Rank (of 109 airports with 20,000+ arrivals) | Median of 10 traffic peers (min per arrival) |
